@@ -1,0 +1,223 @@
+.hidden {
+    display: none !important;
+}
+
+input:focus,
+textarea:focus {
+	outline: none;
+}
+
+input:not([type="checkbox"]),
+textarea {
+	-webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+button {
+    outline: none;
+    border: 0;
+    cursor: pointer;
+}
+
+button:active {
+    outline: none;
+}
+
+button:focus {
+    outline: none;
+}
+
+#change-number {
+    cursor: pointer;
+    text-align: center;
+    justify-content: center;
+}
+
+#name-error,
+#phone-error,
+#email-error,
+#phoneConfirm-error,
+#footerName-error,
+#footerEmail-error,
+#footerPhone-error,
+#codeError {
+    display: inherit;
+    background: transparent !important;
+    font-size: 12px;
+    width: auto;
+    height: auto;
+    color: red;
+    margin: 0;
+    position: absolute;
+    font-family: Verdana, Arial;
+}
+
+#name-error {
+    margin: -18px 0 0 22px;
+}
+
+#email-error {
+    margin: -18px 0 0 22px;
+}
+
+#phone-error {
+    margin: 36px 0 0 22px;
+}
+
+#phoneConfirm-error {
+    margin: 36px 0 0 22px;
+}
+
+#codeError {
+    margin: -60px 0 0 22px;
+}
+
+.iti.iti--allow-dropdown {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iti.iti--allow-dropdown {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.iti__country-name {
+    color: #202020;
+}
+
+.iti-mobile .iti--container {
+    z-index: 999999999;
+}
+
+#phone {
+    padding-left: 64px;
+}
+
+#change-number {
+    display: block;
+    margin: 0 auto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    color: #686868;
+    margin-top: 15px;
+    text-align: center;
+}
+
+#codeError {
+    display: none;
+}
+
+.popup * {
+    font-family: Verdana, Arial;
+}
+
+.popup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999999999;
+}
+
+.popup_content {
+    width: 514px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 34px 43px 50px 43px;
+    position: relative;
+}
+
+.close_popup {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+}
+
+.popup h3 {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 34px;
+    color: #191938;
+    margin-bottom: 25px;
+}
+
+.popup p {
+    color: #191938;
+    margin-bottom: 10px;
+}
+
+.popup label {
+    margin-bottom: 20px;
+    display: block;
+    position: relative;
+}
+
+.popup input {
+    border: 1px solid #C0C0C0;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.popup button {
+    width: 100%;
+}
+
+.popup .politic {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: #747474;
+    max-width: 358px;
+    display: block;
+}
+
+.popup .form_button {
+    margin-bottom: 20px;
+}
+
+.popup_sms_change h3 {
+    margin-bottom: 10px;
+}
+
+.popup_sms_change h3 ~ p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: #686868;
+    margin-bottom: 14px;
+}
+
+.popup .btn_gradient {
+    width: 100%;
+}
+
+@media (max-width: 575px) {
+    .popup_content {
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        align-content: center;
+    }
+    .popup_content form {
+        width: 100%;
+    }
+}
+
+#tildaformcaptchabox {
+    display: none !important;
+}
